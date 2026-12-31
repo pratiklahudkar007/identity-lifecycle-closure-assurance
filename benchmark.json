@@ -1,0 +1,204 @@
+{
+  "seeds": 24,
+  "cases": 5760,
+  "overall": {
+    "total": 5760,
+    "actual_complete": 3456,
+    "actual_incomplete": 2304,
+    "actual_sod_conflicts": 460,
+    "ack_only": {
+      "closed": 4608,
+      "false_close": 1728,
+      "false_hold": 576
+    },
+    "readback": {
+      "closed": 2880,
+      "false_close": 576,
+      "false_hold": 1152
+    },
+    "duplicate_effects": 0,
+    "stale_events_rejected": 576
+  },
+  "by_kind": {
+    "join_clean": {
+      "total": 576,
+      "actual_complete": 576,
+      "actual_incomplete": 0,
+      "actual_sod_conflicts": 0,
+      "ack_only": {
+        "closed": 576,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "readback": {
+        "closed": 576,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "duplicate_effects": 0,
+      "stale_events_rejected": 0
+    },
+    "move_clean": {
+      "total": 576,
+      "actual_complete": 576,
+      "actual_incomplete": 0,
+      "actual_sod_conflicts": 0,
+      "ack_only": {
+        "closed": 576,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "readback": {
+        "closed": 576,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "duplicate_effects": 0,
+      "stale_events_rejected": 0
+    },
+    "leave_timeout_before": {
+      "total": 576,
+      "actual_complete": 0,
+      "actual_incomplete": 576,
+      "actual_sod_conflicts": 0,
+      "ack_only": {
+        "closed": 0,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "readback": {
+        "closed": 0,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "duplicate_effects": 0,
+      "stale_events_rejected": 0
+    },
+    "move_legacy_path": {
+      "total": 576,
+      "actual_complete": 0,
+      "actual_incomplete": 576,
+      "actual_sod_conflicts": 460,
+      "ack_only": {
+        "closed": 576,
+        "false_close": 576,
+        "false_hold": 0
+      },
+      "readback": {
+        "closed": 0,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "duplicate_effects": 0,
+      "stale_events_rejected": 0
+    },
+    "leave_timeout_after": {
+      "total": 576,
+      "actual_complete": 576,
+      "actual_incomplete": 0,
+      "actual_sod_conflicts": 0,
+      "ack_only": {
+        "closed": 0,
+        "false_close": 0,
+        "false_hold": 576
+      },
+      "readback": {
+        "closed": 576,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "duplicate_effects": 0,
+      "stale_events_rejected": 0
+    },
+    "move_stale_readback": {
+      "total": 576,
+      "actual_complete": 576,
+      "actual_incomplete": 0,
+      "actual_sod_conflicts": 0,
+      "ack_only": {
+        "closed": 576,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "readback": {
+        "closed": 0,
+        "false_close": 0,
+        "false_hold": 576
+      },
+      "duplicate_effects": 0,
+      "stale_events_rejected": 0
+    },
+    "leave_missing_readback": {
+      "total": 576,
+      "actual_complete": 576,
+      "actual_incomplete": 0,
+      "actual_sod_conflicts": 0,
+      "ack_only": {
+        "closed": 576,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "readback": {
+        "closed": 0,
+        "false_close": 0,
+        "false_hold": 576
+      },
+      "duplicate_effects": 0,
+      "stale_events_rejected": 0
+    },
+    "move_out_of_order": {
+      "total": 576,
+      "actual_complete": 576,
+      "actual_incomplete": 0,
+      "actual_sod_conflicts": 0,
+      "ack_only": {
+        "closed": 576,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "readback": {
+        "closed": 576,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "duplicate_effects": 0,
+      "stale_events_rejected": 576
+    },
+    "leave_misreported_readback": {
+      "total": 576,
+      "actual_complete": 0,
+      "actual_incomplete": 576,
+      "actual_sod_conflicts": 0,
+      "ack_only": {
+        "closed": 576,
+        "false_close": 576,
+        "false_hold": 0
+      },
+      "readback": {
+        "closed": 576,
+        "false_close": 576,
+        "false_hold": 0
+      },
+      "duplicate_effects": 0,
+      "stale_events_rejected": 0
+    },
+    "move_expired_grant": {
+      "total": 576,
+      "actual_complete": 0,
+      "actual_incomplete": 576,
+      "actual_sod_conflicts": 0,
+      "ack_only": {
+        "closed": 576,
+        "false_close": 576,
+        "false_hold": 0
+      },
+      "readback": {
+        "closed": 0,
+        "false_close": 0,
+        "false_hold": 0
+      },
+      "duplicate_effects": 0,
+      "stale_events_rejected": 0
+    }
+  }
+}
